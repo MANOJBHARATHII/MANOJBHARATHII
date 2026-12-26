@@ -1,5 +1,5 @@
 
-<sub>MANOJ / ENGINEERING PORTFOLIO</sub>
+<sub>MANOJ</sub>
 
 # Engineering intelligence.
 
